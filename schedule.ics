@@ -8,7 +8,7 @@ SUMMARY:[ПРАКТ] Физическая культура и спорт (
  элективная дисциплина)
 DTSTART;TZID=Europe/Moscow:20261208T112000
 DTEND;TZID=Europe/Moscow:20261208T125000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:9b32ab300f5404482121cde75f7fbee19b61325040453371cee8820e3041caa0@herze
  n-schedule
 DESCRIPTION:ст. преп. Плешивцев Михаил Викторо
@@ -21,7 +21,7 @@ SUMMARY:[ЛЕКЦ] Отечественная и зарубежная ли
  тература
 DTSTART;TZID=Europe/Moscow:20261209T094000
 DTEND;TZID=Europe/Moscow:20261209T111000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:284bd0964a504b6a922b2d0caed8881fb96d2019cb1e1a7b7d4b399adda66fd5@herze
  n-schedule
 DESCRIPTION:проф. Докучаев Илья Игоревич\nПрим
@@ -33,7 +33,7 @@ BEGIN:VEVENT
 SUMMARY:[ПРАКТ] Невропатология
 DTSTART;TZID=Europe/Moscow:20261209T112000
 DTEND;TZID=Europe/Moscow:20261209T125000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:8d4c94546aa65539bc349c5391186e27e14b37607ec7b5fc0ba7118b6472ab58@herze
  n-schedule
 DESCRIPTION:доц. Вассерман Евгений Людвигович
@@ -47,7 +47,7 @@ SUMMARY:[ПРАКТ] Отечественная и зарубежная л
  итература
 DTSTART;TZID=Europe/Moscow:20261209T133000
 DTEND;TZID=Europe/Moscow:20261209T150000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:25b173cb8a04522d0f9047729162828bc449ba662f51f1e9b6ce8cf21b2e9e58@herze
  n-schedule
 DESCRIPTION:проф. Докучаев Илья Игоревич\nПрим
@@ -60,7 +60,7 @@ SUMMARY:[ПРАКТ] Психопатология с клиникой ин
  теллектуальных нарушений
 DTSTART;TZID=Europe/Moscow:20261209T151000
 DTEND;TZID=Europe/Moscow:20261209T164000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:025dbab840efc980ca64c484f997141323021d44beb68686ebe121aba0b56e10@herze
  n-schedule
 DESCRIPTION:проф. Шац Игорь Константинович\nПр
@@ -73,7 +73,7 @@ SUMMARY:[ПРАКТ] Психолого-педагогическая ди
  агностика
 DTSTART;TZID=Europe/Moscow:20261210T094000
 DTEND;TZID=Europe/Moscow:20261210T111000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:163d72b350a45a70fafd193d7e1187a7c89a126552b91c48c95d706c5ac4dec1@herze
  n-schedule
 DESCRIPTION:доц. Богачек Ирина Сергеевна\nПрим
@@ -86,7 +86,7 @@ SUMMARY:[ПРАКТ] Психолого-педагогическая ди
  агностика
 DTSTART;TZID=Europe/Moscow:20261210T112000
 DTEND;TZID=Europe/Moscow:20261210T125000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:fcb2b926d242e60dd17c1377744e148f3f4f5f77c7eaec4f76049961598ac198@herze
  n-schedule
 DESCRIPTION:доц. Богачек Ирина Сергеевна\nПрим
@@ -99,7 +99,7 @@ SUMMARY:[ПРАКТ] Психолого-педагогическая ди
  агностика
 DTSTART;TZID=Europe/Moscow:20261210T133000
 DTEND;TZID=Europe/Moscow:20261210T150000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:b20cb1d97c503c3342d031c00d0f13823c58b9cecffa5a682dfe2d287f762128@herze
  n-schedule
 DESCRIPTION:доц. Богачек Ирина Сергеевна\nПрим
@@ -112,7 +112,7 @@ SUMMARY:[ЗАЧЁТ] Факультатив: Профилактика на
  ркозависимости в молодежной среде
 DTSTART;TZID=Europe/Moscow:20261210T151000
 DTEND;TZID=Europe/Moscow:20261210T171000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:5a02b5c4f86603faeeaf6f1bebb897a39c139c5d1d3e405344e8a2cd0cb484b0@herze
  n-schedule
 DESCRIPTION:зав. каф. Буйнов Леонид Геннадьеви
@@ -125,7 +125,7 @@ SUMMARY:[ЛЕКЦ] Система оказания логопедичес
  кой помощи детям с ОВЗ
 DTSTART;TZID=Europe/Moscow:20261211T112000
 DTEND;TZID=Europe/Moscow:20261211T125000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:8741365dd193e8786f9305951f08a413ea0c16705a42c2489527161c0ab7378d@herze
  n-schedule
 DESCRIPTION:доц. Ковалева Мария Владимировна\n
@@ -138,7 +138,7 @@ BEGIN:VEVENT
 SUMMARY:[ЛЕКЦ] Невропатология
 DTSTART;TZID=Europe/Moscow:20261211T133000
 DTEND;TZID=Europe/Moscow:20261211T150000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:c19cd6585ee1f991ad8df0e1894459efb03dddd250cf855109057a3d3eb74af2@herze
  n-schedule
 DESCRIPTION:доц. Вассерман Евгений Людвигович
@@ -152,7 +152,7 @@ SUMMARY:[ПРАКТ] Физическая культура и спорт (
  элективная дисциплина)
 DTSTART;TZID=Europe/Moscow:20261211T151000
 DTEND;TZID=Europe/Moscow:20261211T164000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:c23a03608c1502c68122a1bae33a868011b3ebf2a775978b9696cfa271915f35@herze
  n-schedule
 DESCRIPTION:ст. преп. Плешивцев Михаил Викторо
@@ -165,7 +165,7 @@ SUMMARY:[ЛАБ] Учебная практика (предметно-со
  держательная)
 DTSTART;TZID=Europe/Moscow:20261212T094000
 DTEND;TZID=Europe/Moscow:20261212T111000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:856dea8c21846ccf7be27cf013ca969c37d716a3a41985e0c087d705111a88d8@herze
  n-schedule
 DESCRIPTION:доц. Вассерман Евгений Людвигович
@@ -179,7 +179,7 @@ SUMMARY:[ЛАБ] Учебная практика (предметно-со
  держательная)
 DTSTART;TZID=Europe/Moscow:20261212T112000
 DTEND;TZID=Europe/Moscow:20261212T125000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:e8a4870635f64804842e50fc356cf9728a3d15c19d6ca51a54c764b7afa944ad@herze
  n-schedule
 DESCRIPTION:доц. Вассерман Евгений Людвигович
@@ -193,7 +193,7 @@ SUMMARY:[ПРАКТ] Отечественная и зарубежная л
  итература
 DTSTART;TZID=Europe/Moscow:20261214T112000
 DTEND;TZID=Europe/Moscow:20261214T125000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:e9e1b84e3ab5610b88970806806be48c49584ab2095f383be8d7423b6b2c2808@herze
  n-schedule
 DESCRIPTION:проф. Докучаев Илья Игоревич\nПрим
@@ -206,7 +206,7 @@ SUMMARY:[ЛАБ] Учебная практика (предметно-со
  держательная)
 DTSTART;TZID=Europe/Moscow:20261214T133000
 DTEND;TZID=Europe/Moscow:20261214T150000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:bbc3e7c5abde7a7fa84df301c14f9405b1a32acfc42b9166ec9eb7d9c049c2fb@herze
  n-schedule
 DESCRIPTION:доц. Гончарова Валерия Александро
@@ -219,7 +219,7 @@ SUMMARY:[ЛАБ] Учебная практика (предметно-со
  держательная)
 DTSTART;TZID=Europe/Moscow:20261214T151000
 DTEND;TZID=Europe/Moscow:20261214T164000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:34037330c477c2b78a561429bb435f8861aff7e6cf59dd0ea80253dd792fab96@herze
  n-schedule
 DESCRIPTION:доц. Гончарова Валерия Александро
@@ -232,7 +232,7 @@ SUMMARY:[ЛАБ] Технологии логопедической диа
  гностики
 DTSTART;TZID=Europe/Moscow:20261215T133000
 DTEND;TZID=Europe/Moscow:20261215T150000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:cbfbbc684f980b383e6cb4d7cb4ded31c40bf12e4277fe89d931111f2a13c742@herze
  n-schedule
 DESCRIPTION:доц. Герасименко Юлия Викторовна\n
@@ -244,7 +244,7 @@ BEGIN:VEVENT
 SUMMARY:[ПРАКТ] Невропатология
 DTSTART;TZID=Europe/Moscow:20261216T112000
 DTEND;TZID=Europe/Moscow:20261216T125000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:77905c476932e5192003d41f2d27ab36f08c32a9f562bcd4c94a2ab4bc7203f2@herze
  n-schedule
 DESCRIPTION:доц. Вассерман Евгений Людвигович
@@ -258,7 +258,7 @@ SUMMARY:[ПРАКТ] Система оказания логопедиче
  ской помощи детям с ОВЗ
 DTSTART;TZID=Europe/Moscow:20261216T133000
 DTEND;TZID=Europe/Moscow:20261216T150000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:af4eb253c0a8722da50628a71c8458c4d922bc852443be735f7da6fe81fdbd55@herze
  n-schedule
 DESCRIPTION:доц. Ковалева Мария Владимировна\n
@@ -272,7 +272,7 @@ SUMMARY:[ПРАКТ] Психопатология с клиникой ин
  теллектуальных нарушений
 DTSTART;TZID=Europe/Moscow:20261216T151000
 DTEND;TZID=Europe/Moscow:20261216T164000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:f923fd492e6bc211d2a655850b0c25e6370cca94a0ed3d27f222d2a9836985b3@herze
  n-schedule
 DESCRIPTION:проф. Шац Игорь Константинович\nПр
@@ -285,7 +285,7 @@ SUMMARY:[ЛАБ] Технологии логопедической диа
  гностики
 DTSTART;TZID=Europe/Moscow:20261218T133000
 DTEND;TZID=Europe/Moscow:20261218T150000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:dbc58465918b473ce294e366caa236d7b5ff55b73cda0f5c9d83f6c2b6388b32@herze
  n-schedule
 DESCRIPTION:доц. Герасименко Юлия Викторовна\n
@@ -298,7 +298,7 @@ SUMMARY:[ЛАБ] Технологии логопедической диа
  гностики
 DTSTART;TZID=Europe/Moscow:20261218T151000
 DTEND;TZID=Europe/Moscow:20261218T164000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:cbd6e99dfa565d7057f251ffa823d7bf9f07c970282a01db8bc52129f5e858f0@herze
  n-schedule
 DESCRIPTION:доц. Герасименко Юлия Викторовна\n
@@ -311,7 +311,7 @@ SUMMARY:[ЗАЧЁТ] Учебная практика (предметно-
  содержательная)
 DTSTART;TZID=Europe/Moscow:20261221T112000
 DTEND;TZID=Europe/Moscow:20261221T120500
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:951a1e0ad5bb943b857423cff7f07bb869fb7be8746118a3940e3e55b939a000@herze
  n-schedule
 DESCRIPTION:доц. Гончарова Валерия Александро
@@ -324,7 +324,7 @@ SUMMARY:[ЛЕКЦ] Отечественная и зарубежная ли
  тература
 DTSTART;TZID=Europe/Moscow:20261223T094000
 DTEND;TZID=Europe/Moscow:20261223T111000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:42490de70dd16f28515265c41747d6c98113b6531e62242c693e8e04ba228aba@herze
  n-schedule
 DESCRIPTION:проф. Докучаев Илья Игоревич\nПрим
@@ -337,7 +337,7 @@ SUMMARY:[ПРАКТ] Отечественная и зарубежная л
  итература
 DTSTART;TZID=Europe/Moscow:20261223T133000
 DTEND;TZID=Europe/Moscow:20261223T150000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:a17769af4d017fd7ba084a2d9ac94e4f190cd6e70790b8fa02347826f321d4e5@herze
  n-schedule
 DESCRIPTION:проф. Докучаев Илья Игоревич\nПрим
@@ -350,7 +350,7 @@ SUMMARY:[ЗАЧЁТ] Технологии логопедической д
  иагностики
 DTSTART;TZID=Europe/Moscow:20261224T094000
 DTEND;TZID=Europe/Moscow:20261224T102500
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:658a9a6041840ded90de9db243a566b77fa93c99ac8c7eb9019f44ceaab9af4b@herze
  n-schedule
 DESCRIPTION:доц. Герасименко Юлия Викторовна
@@ -362,7 +362,7 @@ SUMMARY:[ЗЧ/ОЦ] Отечественная и зарубежная л
  итература
 DTSTART;TZID=Europe/Moscow:20261224T133000
 DTEND;TZID=Europe/Moscow:20261224T163500
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:72d085c8bfb9ebbb0caaf1b6929cb7aebb3588be230d3d4772dee182fbe178ee@herze
  n-schedule
 DESCRIPTION:проф. Докучаев Илья Игоревич
@@ -374,7 +374,7 @@ SUMMARY:[ЗАЧЁТ] Учебная практика (предметно-
  содержательная)
 DTSTART;TZID=Europe/Moscow:20261226T094000
 DTEND;TZID=Europe/Moscow:20261226T102500
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:11305b92abce0e7fb3d47190ff24337998859f5a917a1019587d3c560ef6965c@herze
  n-schedule
 DESCRIPTION:доц. Вассерман Евгений Людвигович
@@ -387,7 +387,7 @@ SUMMARY:[КОНСУЛЬТАЦИЯ] Система оказания лог
  опедической помощи детям с ОВЗ
 DTSTART;TZID=Europe/Moscow:20261229T100000
 DTEND;TZID=Europe/Moscow:20261229T110000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:185c6f89208900c3d5301f3719cb012fa04963e5b79a9437c4255005460779e8@herze
  n-schedule
 DESCRIPTION:доц. Ковалева Мария Владимировна\n
@@ -399,7 +399,7 @@ SUMMARY:[КОНСУЛЬТАЦИЯ] Психолого-педагогиче
  ская диагностика
 DTSTART;TZID=Europe/Moscow:20270112T180000
 DTEND;TZID=Europe/Moscow:20270112T190000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:bdfecbff9fb4e65602efcfcd621bf8567ec1636d2488cfc16efc0342a99cb365@herze
  n-schedule
 DESCRIPTION:доц. Богачек Ирина Сергеевна
@@ -410,7 +410,7 @@ SUMMARY:[ЭКЗАМЕН] Психолого-педагогическая
  диагностика
 DTSTART;TZID=Europe/Moscow:20270114T094000
 DTEND;TZID=Europe/Moscow:20270114T123000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:98bf348d7320acf066fc5f1849ff0e266f0fa7881413ba2ec01aab8f21404e42@herze
  n-schedule
 DESCRIPTION:доц. Богачек Ирина Сергеевна
@@ -422,7 +422,7 @@ SUMMARY:[ЭКЗАМЕН] Система оказания логопеди
  ческой помощи детям с ОВЗ
 DTSTART;TZID=Europe/Moscow:20270118T100000
 DTEND;TZID=Europe/Moscow:20270118T143000
-DTSTAMP:20261208T014317Z
+DTSTAMP:20261208T130014Z
 UID:ccf790641f40d8210358ccc47a9923dd6229291935c93788fc86f067e89eee68@herze
  n-schedule
 DESCRIPTION:доц. Ковалева Мария Владимировна\n
