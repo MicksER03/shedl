@@ -8,7 +8,7 @@ SUMMARY:[КОНСУЛЬТАЦИЯ] Психолого-педагогиче
  ская диагностика
 DTSTART;TZID=Europe/Moscow:20270112T180000
 DTEND;TZID=Europe/Moscow:20270112T190000
-DTSTAMP:20270102T111422Z
+DTSTAMP:20270102T180606Z
 UID:bdfecbff9fb4e65602efcfcd621bf8567ec1636d2488cfc16efc0342a99cb365@herze
  n-schedule
 DESCRIPTION:доц. Богачек Ирина Сергеевна
@@ -19,7 +19,7 @@ SUMMARY:[ЭКЗАМЕН] Психолого-педагогическая
  диагностика
 DTSTART;TZID=Europe/Moscow:20270114T094000
 DTEND;TZID=Europe/Moscow:20270114T123000
-DTSTAMP:20270102T111422Z
+DTSTAMP:20270102T180606Z
 UID:98bf348d7320acf066fc5f1849ff0e266f0fa7881413ba2ec01aab8f21404e42@herze
  n-schedule
 DESCRIPTION:доц. Богачек Ирина Сергеевна
@@ -31,13 +31,337 @@ SUMMARY:[ЭКЗАМЕН] Система оказания логопеди
  ческой помощи детям с ОВЗ
 DTSTART;TZID=Europe/Moscow:20270118T100000
 DTEND;TZID=Europe/Moscow:20270118T143000
-DTSTAMP:20270102T111422Z
+DTSTAMP:20270102T180606Z
 UID:ccf790641f40d8210358ccc47a9923dd6229291935c93788fc86f067e89eee68@herze
  n-schedule
 DESCRIPTION:доц. Ковалева Мария Владимировна\n
  Примечание: 2 гр 19 чел\nMoodle: https://moodle.herzen.spb.
  ru/course/view.php?id=38266
 LOCATION:ауд. 204\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270208T112000
+DTEND;TZID=Europe/Moscow:20270208T125000
+DTSTAMP:20270102T180606Z
+UID:930fb0a29fb706e5d0f90215fccbd86f81665fc35b4bc9947ef08dfd315a2fb0@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 8.02—15.02
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270208T133000
+DTEND;TZID=Europe/Moscow:20270208T150000
+DTSTAMP:20270102T180606Z
+UID:116de010b79c429b5dab7843754c3e083ce2e3c0089c28fcd2592600e88f0551@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 8.02—15.02
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270215T112000
+DTEND;TZID=Europe/Moscow:20270215T125000
+DTSTAMP:20270102T180606Z
+UID:017e5097d97b4c358c0ff3ba00563fda12b488a9ef0ac40b5ebed0162b5e5ef7@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 8.02—15.02
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270215T133000
+DTEND;TZID=Europe/Moscow:20270215T150000
+DTSTAMP:20270102T180606Z
+UID:d964d9621dbf2e535f635090f64064b3c4c7235d57b4a219ed31f6cfa6835dfb@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 8.02—15.02
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270301T112000
+DTEND;TZID=Europe/Moscow:20270301T125000
+DTSTAMP:20270102T180606Z
+UID:6f05c625a1b5f56734a312ab10de935b2da6da5db7066d4df6a0e80e9b3ec037@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 1.03
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270301T133000
+DTEND;TZID=Europe/Moscow:20270301T150000
+DTSTAMP:20270102T180606Z
+UID:cc0485fcf81cfef78ab00ffa43b887af69b8255cc3c54799301e159f4973b352@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 1.03
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270329T094000
+DTEND;TZID=Europe/Moscow:20270329T111000
+DTSTAMP:20270102T180606Z
+UID:c887a6b9bee7146501422601af35d86ac52085ce1a614dafebae4b0f37de80bb@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 29.03—19.04
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270329T112000
+DTEND;TZID=Europe/Moscow:20270329T125000
+DTSTAMP:20270102T180606Z
+UID:87dd8b665ae535e2765f60e51325bf14874e1b75b0f5e9eab209404dcacf60d1@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 29.03—19.04
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270405T094000
+DTEND;TZID=Europe/Moscow:20270405T111000
+DTSTAMP:20270102T180606Z
+UID:acf33af9b8feb3837f3b92e80eeaf3661781ba4178784867070b190965857a07@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 29.03—19.04
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270405T112000
+DTEND;TZID=Europe/Moscow:20270405T125000
+DTSTAMP:20270102T180606Z
+UID:c5efe3e4ee7231b43c966029a403634c5342cb61bc936f5736e01266fdad1642@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 29.03—19.04
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270405T133000
+DTEND;TZID=Europe/Moscow:20270405T150000
+DTSTAMP:20270102T180606Z
+UID:c81a2a1a6716b8b59a78d6d7cb32e040f73e84c366ca86619520c0c6c3eee7fa@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 5.04—12.04
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270412T094000
+DTEND;TZID=Europe/Moscow:20270412T111000
+DTSTAMP:20270102T180606Z
+UID:3dc1858b97e030b041e43c1d2cd0319e901fad64cfa42b653b9c4e73728cf320@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 29.03—19.04
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270412T112000
+DTEND;TZID=Europe/Moscow:20270412T125000
+DTSTAMP:20270102T180606Z
+UID:23bc875f2344ae7d597f56d030a27a31347d97883fc6fe563daa99882e92ef10@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 29.03—19.04
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270412T133000
+DTEND;TZID=Europe/Moscow:20270412T150000
+DTSTAMP:20270102T180606Z
+UID:d694b73970f27d2b23dbbc1152478f8629e26d630cd27c46e13597d5fb002cde@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 5.04—12.04
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270419T094000
+DTEND;TZID=Europe/Moscow:20270419T111000
+DTSTAMP:20270102T180606Z
+UID:4de3cc908e62bbd0c233d457299b57cbdd0a40289ea865d806b17f0b8cf2b1d6@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 29.03—19.04
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270419T112000
+DTEND;TZID=Europe/Moscow:20270419T125000
+DTSTAMP:20270102T180606Z
+UID:200a3ebbb3549cbe1ebac1a3c30dd822b336189c4792770fa7bc57b50fd4bdf8@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 29.03—19.04
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270419T133000
+DTEND;TZID=Europe/Moscow:20270419T150000
+DTSTAMP:20270102T180606Z
+UID:555b230bb9f9e3ff367267b2197eb0feb7d4309e1ac5c918ab21216d908f51b0@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 19.04
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270426T112000
+DTEND;TZID=Europe/Moscow:20270426T125000
+DTSTAMP:20270102T180606Z
+UID:69d0a6469557e92beffcde8c9fafe385d9a548a1f1b42448259b5b45071403ad@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 26.04
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270426T133000
+DTEND;TZID=Europe/Moscow:20270426T150000
+DTSTAMP:20270102T180606Z
+UID:f0ca31fe27387bfe696d254da493435c7c3c3f8086539c56639de5eb93c57a18@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 26.04
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270517T112000
+DTEND;TZID=Europe/Moscow:20270517T125000
+DTSTAMP:20270102T180606Z
+UID:9de3150e4bd228a9db47c21628b700e8b13767c042f79efeef1a2262aa72f027@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 17.05—7.06
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270517T133000
+DTEND;TZID=Europe/Moscow:20270517T150000
+DTSTAMP:20270102T180606Z
+UID:f92f5832df256aceca596fb04e8f3ceb7d29bdef1706a174fd3ba0b05358c47b@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 17.05—7.06
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270524T112000
+DTEND;TZID=Europe/Moscow:20270524T125000
+DTSTAMP:20270102T180606Z
+UID:6f0cc59ffbadd13bccf1b23979e0e1ae48a7e478744497d1f3787d75a17e5b28@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 17.05—7.06
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270524T133000
+DTEND;TZID=Europe/Moscow:20270524T150000
+DTSTAMP:20270102T180606Z
+UID:841ed5a42fafca74f06b19cf7966d3c550cad26d4647a123e859d7825c2ffdde@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 17.05—7.06
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270531T112000
+DTEND;TZID=Europe/Moscow:20270531T125000
+DTSTAMP:20270102T180606Z
+UID:97a8d2a521ac03160605a0ff3e4959844f6613419f26dd648998608d16fe6fcc@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 17.05—7.06
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270531T133000
+DTEND;TZID=Europe/Moscow:20270531T150000
+DTSTAMP:20270102T180606Z
+UID:801ec3f0f82c2e65917a9294c614c3b039921d90555e10a64c5019e4b35c2e43@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 17.05—7.06
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270607T112000
+DTEND;TZID=Europe/Moscow:20270607T125000
+DTSTAMP:20270102T180606Z
+UID:a1496f2454eceb6afd93c7103233e43f5c1c8a8ceb6389cba2bb72d8a291771c@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 17.05—7.06
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
+ я\, д. 26)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТ] Онтолингвистика
+DTSTART;TZID=Europe/Moscow:20270607T133000
+DTEND;TZID=Europe/Moscow:20270607T150000
+DTSTAMP:20270102T180606Z
+UID:2aa208bdc0660903f31b68b83871a3ba7689525604b92aefa7a6f12a2331c7db@herze
+ n-schedule
+DESCRIPTION:доц. Еливанова Мария Анатольевна\n
+ Примечание: 17.05—7.06
+LOCATION:ауд. 222\, корпус 27 (ул. Малая Посадска
  я\, д. 26)
 END:VEVENT
 END:VCALENDAR
